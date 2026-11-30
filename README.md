@@ -42,7 +42,7 @@ Here are some projects I'm working on or plan to build:
 
 Check back as I add more projects!
 
-## 🎯 2026 Learning Goals
+## 🎯 2027 Learning Goals
 
 -   [ ] Build a strong foundation in Python.
 -   [ ] Practice problem solving regularly.
